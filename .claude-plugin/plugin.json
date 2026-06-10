@@ -1,0 +1,12 @@
+{
+  "name": "atlassian-multi",
+  "version": "1.0.0",
+  "description": "Multi-account Atlassian MCP — Jira + Confluence across multiple workspaces, auto-routing by URL or issue key",
+  "author": "ntlongctt",
+  "mcpServers": {
+    "atlassian": {
+      "command": "npx",
+      "args": ["-y", "atlassian-multi-mcp"]
+    }
+  }
+}
